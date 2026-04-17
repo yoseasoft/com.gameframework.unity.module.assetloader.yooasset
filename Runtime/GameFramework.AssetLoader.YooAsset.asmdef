@@ -1,0 +1,20 @@
+{
+    "name": "GameFramework.AssetLoader.YooAsset",
+    "rootNamespace": "",
+    "references": [
+        "NovaFramework.AssetLoader",
+        "NovaEngine.Basic",
+        "NovaEngine.Import"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "GAME_COMPILE || UNITY_EDITOR"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
